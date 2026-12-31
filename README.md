@@ -1,6 +1,8 @@
 # ImageJ FIJI Macro Tutorial
 
-📘 View the full tutorial here:  
+[![DOI](https://zenodo.org/badge/github/972423109.svg)](https://doi.org/10.5281/zenodo.25819853)
+
+View the full tutorial here:  
 👉 [Open Website](https://marniemaddock.github.io/FIJI-macro-tutorial/)
 
 This tutorial walks you through writing and automating image analysis using macros in ImageJ / FIJI. 
@@ -14,16 +16,16 @@ If you’ve found this resource useful, please consider **sharing it with your c
 
 I’m always looking to improve this guide. If you:
 
--   🐛 Found a bug or error in the macro code
--   ❓ Think a topic could be explained better
--   📚 Have a suggestion for a new section or feature
--   💡 Created your own macro and want to contribute it
+-   Found a bug or error in the macro code
+-   Think a topic could be explained better
+-   Have a suggestion for a new section or feature
+-   Created your own macro and want to contribute it
 
 ...I would love to hear from you!
 
 You can submit feedback or suggest changes by [opening an issue on GitHub](https://github.com/MarnieMaddock/FIJI-macro-tutorial/issues).
 
-> 🛠️ Don't worry if you're not a GitHub pro — even just pointing out a typo is helpful!
+> Don't worry if you're not a GitHub pro — even just pointing out a typo is helpful!
 
 Thank you for helping make this guide better for everyone!
 
